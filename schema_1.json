@@ -1,0 +1,47 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "document_schema",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "The name of the person who completed the self-assessment for the algorithm subject."
+        },
+        "date": {
+          "type": "string",
+          "description": "The date when the self-assessment was completed, formatted as year-month-day."
+        },
+        "question_1_bfs_dfs_usage": {
+          "type": "string",
+          "description": "Explanation of how BFS and DFS algorithms are used in robot algorithms with examples."
+        },
+        "question_1_bfs_dfs_example": {
+          "type": "string",
+          "description": "Examples illustrating BFS and DFS usage such as BFS for flat terrain exploration and DFS for deep sea exploration."
+        },
+        "question_2_faster_algorithm": {
+          "type": "string",
+          "description": "The algorithm that is generally faster between Dijkstra and A*, including the reason for its speed advantage."
+        },
+        "question_2_reasoning": {
+          "type": "string",
+          "description": "Explanation why A* is faster than Dijkstra, highlighting goal-directed search versus exhaustive search."
+        },
+        "question_3_navigation_obstacle_avoidance": {
+          "type": "string",
+          "description": "Description of the topics and their sequence involved in obstacle avoidance when navigating TurtleBot3 Waffle."
+        },
+        "question_4_costmap_layers_roles": {
+          "type": "string",
+          "description": "Explanation of the roles of the three Costmap layers: static layer, obstacle layer, and inflation layer."
+        },
+        "question_5_environment_difference_and_filter": {
+          "type": "string",
+          "description": "Examples of differences between ideal and real-world environments when driving TurtleBot3 and the filter used to correct errors."
+        }
+      }
+    }
+  }
+}
